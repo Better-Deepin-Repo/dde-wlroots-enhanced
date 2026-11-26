@@ -1,4 +1,4 @@
-dde-wlroots (0.20.2.1) unstable; urgency=medium
+dde-wlroots (0.20.2.2) unstable; urgency=medium
 
   * feat: expose feature vars and skip install as subproject
 
